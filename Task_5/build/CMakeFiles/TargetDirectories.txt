@@ -1,0 +1,3 @@
+C:/Users/Legion/Documents/553503/OAiP/LR7/Task_5/build/CMakeFiles/barrels.dir
+C:/Users/Legion/Documents/553503/OAiP/LR7/Task_5/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/Legion/Documents/553503/OAiP/LR7/Task_5/build/CMakeFiles/ZERO_CHECK.dir
